@@ -8,7 +8,8 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "oa-cohorts>=0.14,<0.16",
+    # 0.16 adds support for omop-alchemy 3. Keep 0.14 and 0.15 for omop-alchemy 2.
+    "oa-cohorts>=0.14,<0.17",
     "sqlalchemy>=2.0",
 ]
 

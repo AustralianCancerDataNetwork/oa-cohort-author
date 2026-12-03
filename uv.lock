@@ -813,7 +813,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "oa-cohorts", specifier = ">=0.14,<0.16" },
+    { name = "oa-cohorts", specifier = ">=0.14,<0.17" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "pytest-cov", marker = "extra == 'dev'", specifier = ">=4.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.16.1,<0.17" },
@@ -824,7 +824,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "oa-cohorts"
-version = "0.15.0"
+version = "0.16.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "alembic" },
@@ -835,9 +835,9 @@ dependencies = [
     { name = "rich" },
     { name = "typer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9e/c8/89d32f680f1a18a795e82ce5fab0ab60055d70a8f771fa291a9c031c9833/oa_cohorts-0.15.0.tar.gz", hash = "sha256:869548d1adb4f9a39c509d4ffe0b57fa2d9b4ad2a37e43d38e60ae797ba98de3", size = 1813601, upload-time = "2026-11-19T11:15:03.816Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cd/f5/0f3997c2ec878425feb90222dbe901aba29fd6fb3a1fcb0779f3b26a2b5a/oa_cohorts-0.16.0.tar.gz", hash = "sha256:ea86cbdb0ee7262c7dc68a4a934ad33ac8f748205bade93aef34c3673e9666d6", size = 1814039, upload-time = "2026-11-27T00:30:18.652Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/40/78/35d254a45630b4272fb99c811bbdf39312334698f02d7521c5a55129c4a4/oa_cohorts-0.15.0-py3-none-any.whl", hash = "sha256:e5f514e243c6e98c3aab00a7e4d9600e902d63bdf256eb52d4c586a1f921ba8f", size = 118109, upload-time = "2026-11-19T11:15:02.339Z" },
+    { url = "https://files.pythonhosted.org/packages/49/a2/1426a2baebdf6c61b108fcc4dc80767ee25c68274542aa7a38cb40179c5b/oa_cohorts-0.16.0-py3-none-any.whl", hash = "sha256:a16c1e5cbcfd8f79fa8f7c06ab2b06116bb5e1a37002408b3a64abaa989305ed", size = 118257, upload-time = "2026-11-27T00:30:16.961Z" },
 ]
 
 [[package]]
@@ -860,7 +860,7 @@ wheels = [
 
 [[package]]
 name = "omop-alchemy"
-version = "2.0.0"
+version = "3.0.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "oa-configurator" },
@@ -872,9 +872,9 @@ dependencies = [
     { name = "typer" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/10/4b/a925c1db558070a4a807a38456a90dab33ab766e18cd3de890dae94295ca/omop_alchemy-2.0.0.tar.gz", hash = "sha256:403848b2c377ef6200119f4d5280a1b7e1abe0c42e8681fe16a74ee87fa82259", size = 734827, upload-time = "2026-10-10T23:39:29.99Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a4/4f/22055da2c2e6cd4a6091a58805d98130b5771a3e204b63696073300f340c/omop_alchemy-3.0.1.tar.gz", hash = "sha256:f31fbd53694d81b4c3615570734090f8925354234458d3b45d8a618fe0e946b2", size = 759049, upload-time = "2026-11-26T22:59:15.872Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7a/d2/2c271ce7d09b978bf812b698baf9000f1bc56afa2d1915b58c9b079875db/omop_alchemy-2.0.0-py3-none-any.whl", hash = "sha256:17cdbf3d901f23da339b7e4d4598f22f178499733fa326884de6e0de40c78f02", size = 298023, upload-time = "2026-10-10T23:39:28.182Z" },
+    { url = "https://files.pythonhosted.org/packages/06/90/dd2bb15e458ce8867ea5ec7d89f5bc934953b0e0ec9a5a098feed5780adb/omop_alchemy-3.0.1-py3-none-any.whl", hash = "sha256:91ae99a9747ea39cd70bf7e6a0cdaaa2dd7367c47067042b1fd051bfa0cc9938", size = 308601, upload-time = "2026-11-26T22:59:14.07Z" },
 ]
 
 [package.optional-dependencies]
@@ -884,7 +884,7 @@ postgres = [
 
 [[package]]
 name = "omop-constructs"
-version = "0.13.0"
+version = "0.14.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "oa-configurator" },
@@ -893,14 +893,14 @@ dependencies = [
     { name = "orm-loader" },
     { name = "sqlalchemy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/bb/6d/1837c427aa227d9ce95302bb91b44bccc5ee79b84bc17ef98f5246ccea59/omop_constructs-0.13.0.tar.gz", hash = "sha256:b96eab034834a55b0dec64f5e78ea89bcdf185edcdba4db33d18fa54d9f7a173", size = 286744, upload-time = "2026-11-18T22:45:07Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ca/a4/1ff2552292789e7f745f755f7fe78afaecb0636c275fdfd852d56755a1f2/omop_constructs-0.14.0.tar.gz", hash = "sha256:fbff7f33c5b3e405ed1dfa092e3f052f0270536c68ee3254093c829b8f3b6796", size = 286914, upload-time = "2026-11-26T23:07:26.021Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d9/f2/7d2910b76dac3d454437efea9ee84f3ad0bdde8bfe6d93c3328a204183bc/omop_constructs-0.13.0-py3-none-any.whl", hash = "sha256:582fce6f372a18a37c5ea1950ac350feec8630cd54ad70d82f65c1b04cf9264b", size = 102613, upload-time = "2026-11-18T22:45:05.707Z" },
+    { url = "https://files.pythonhosted.org/packages/2b/85/d9ea92f492dac296e28c8949b528c6f75625b1b4deba8e638bd922cdd7f0/omop_constructs-0.14.0-py3-none-any.whl", hash = "sha256:d730cf2c0a89609452797d9f7bdf2db7ab1adbc2bc84a807ccc6166bf056df8c", size = 102628, upload-time = "2026-11-26T23:07:24.409Z" },
 ]
 
 [[package]]
 name = "omop-semantics"
-version = "0.6.2"
+version = "0.8.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "linkml" },
@@ -910,9 +910,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c4/c8/89354f4c627a54490aa8d68175665f9f860c65be424e1efdffd16776adc5/omop_semantics-0.6.2.tar.gz", hash = "sha256:ba01bf589cbd7c68163390c07dfefd960780251635773d80a5a9f8243b2be8f5", size = 202242, upload-time = "2026-09-07T02:41:57.009Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7a/9d/854a073862b748ccfe0aa4eb423f5697369c77fb5ed291508f4a2562c49a/omop_semantics-0.8.0.tar.gz", hash = "sha256:4f54ef79308ac0277c168c17a228846130c63e849740c5fff84cc2ca7659f162", size = 208361, upload-time = "2026-11-26T14:05:38.361Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0a/a3/9b71a40c0a269dffb6188f38cc908e13e2d6290f92201587d45b2bafaf8b/omop_semantics-0.6.2-py3-none-any.whl", hash = "sha256:1a9ac1dd8ae2f31c8ee150b8fb9e644ee21d287b071e1d11b4258f6954bd91bb", size = 66803, upload-time = "2026-09-07T02:41:55.506Z" },
+    { url = "https://files.pythonhosted.org/packages/2e/ef/b97b670c733b71cf2dc1b63a032f174037ccfec1f5b55949b0e5b8b9cff7/omop_semantics-0.8.0-py3-none-any.whl", hash = "sha256:67b187de37724faee6be5621117a645544857557528f836079beb420b0f42783", size = 71667, upload-time = "2026-11-26T14:05:37.043Z" },
 ]
 
 [[package]]
@@ -929,18 +929,17 @@ wheels = [
 
 [[package]]
 name = "orm-loader"
-version = "2.0.0"
+version = "3.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "chardet" },
     { name = "oa-configurator" },
-    { name = "pandas" },
     { name = "pyarrow" },
     { name = "sqlalchemy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6a/cd/b3a29d383b80e1c282a3ee12a28f00b5608802763dd98ed7b3adc637e630/orm_loader-2.0.0.tar.gz", hash = "sha256:73232ecb5f1474738e54f30fae89999620d57cc41456ae799669a74c690a76b3", size = 171586, upload-time = "2026-10-10T23:22:15.966Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/16/e4/3535ecb78ba058de22308d1b2abd6d143586c22a39e15526486cdabb845b/orm_loader-3.0.0.tar.gz", hash = "sha256:865d14bf853a312acb6f43c6d63825f73436f41d219aae7caae086da915eb5cd", size = 223323, upload-time = "2026-11-05T04:55:59.646Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1c/61/6687b9c1602deb1c364d4653c641698e3de298b9c4f5dc98c59698455ac7/orm_loader-2.0.0-py3-none-any.whl", hash = "sha256:a118ddc3fcb611d658b7be52f616b641804ae65067efd05753d1bc14a03b52c9", size = 74959, upload-time = "2026-10-10T23:22:14.645Z" },
+    { url = "https://files.pythonhosted.org/packages/a0/96/22b96702ab51b867994839589408509a0e4173d0d5b27d4d7cf1c8d89ed6/orm_loader-3.0.0-py3-none-any.whl", hash = "sha256:0f91ce37c1bc930113d9476130521cb74b755010705173c281cf1d6262a1a4ef", size = 96094, upload-time = "2026-11-05T04:55:57.896Z" },
 ]
 
 [[package]]
