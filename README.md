@@ -2,7 +2,7 @@
 
 `oa-cohort-author` provides a Python API for managing cohort and report definitions based on the models in `oa-cohorts`. It supports workspace retrieval, validation, SQL previews and changes to stored definitions and their relationships.
 
-The authoring and execution environments are independent. Loading or changing stored definitions requires access to the configuration database, but not a CDM runtime database or the materialized views provided by `omop-constructs`. Report execution is handled separately by `oa-cohorts`.
+The authoring service uses the configuration database and does not require a connection to the PostgreSQL CDM runtime or its omop-constructs materialized views. SQLite is supported for this configuration-only workflow. Report execution is handled separately by oa-cohorts against the PostgreSQL runtime.
 
 ```mermaid
 flowchart TD
