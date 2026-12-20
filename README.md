@@ -68,7 +68,7 @@ Use a dedicated session for mutation operations, as commits and rollbacks also a
 
 ## Compatibility
 
-Supported `oa-cohorts` versions: `>=0.14,<0.18`.
+Supported `oa-cohorts` versions: `>=0.14,<0.19`.
 
 ## Development
 
